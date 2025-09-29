@@ -1,0 +1,45 @@
+body{
+    background:purple;
+}
+img{
+    border: solid lightskyblue 19px;
+    border-radius: 50%;
+    margin: 69px;
+}
+#username {
+    font-size: 146px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    color: blue;
+    border: solid 29px black;  
+    text-align: center; 
+}
+#pitch{
+    border: solid 7px;
+    background-color: blue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+    text-align: center;
+    text-decoration: wavy;
+}
+#DM {
+    font-size: 45px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: blue;
+    text-align: center;
+    text-decoration: wavy 35px;
+}
+#project{
+    font-size: bolder 39px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: blue;
+    text-align: center;
+    border-radius: 15px;;
+}
+button{
+    margin: 66px;
+    color: black;
+}
+a{
+    margin: 66px;
+    color: darkblue;
+}
